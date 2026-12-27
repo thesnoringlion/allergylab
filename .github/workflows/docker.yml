@@ -12,7 +12,5 @@ jobs:
       run: |
         cd Part7a
         docker build -t ${{ secrets.DOCKER_USERNAME }}/al-app:latest ./app
-        ${{ secrets.DOCKER_USERNAME }}
-        docker build -t ${​{ secrets.DOCKER_USERNAME }}/al-db-loader:latest ./db-loader
-        docker build -t ${​{ secrets.DOCKER_USERNAME }}/al-email:latest ./email 
-        
+        docker build -t ${{ secrets.DOCKER_USERNAME }}/al-db-loader:latest ./db-loader
+        docker build -t ${{ secrets.DOCKER_USERNAME }}/al-email:latest ./email
