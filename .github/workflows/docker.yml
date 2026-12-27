@@ -1,4 +1,4 @@
-name: AllergyLab CI/CD
+name: AllergyLab CI
 
 on: [push]
 
